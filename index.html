@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Download EXOTIC GB HUB | Android App & Web Platform</title>
+
+  <!-- Google Fonts & Font Awesome Icons (Matches Dashboard Theme) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <meta name="theme-color" content="#4f46e5">
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- INTERACTIVE AQUARIUM CANVAS BACKGROUND (from a.html) -->
+  <canvas id="aquariumCanvas"></canvas>
+
+  <!-- FLOATING NAVBAR (Dashboard Theme) -->
+  <header class="nav-container">
+    <nav class="navbar">
+      <a href="#top" class="nav-left">
+        <div class="nav-logo-icon">
+          <img
+            src="ChatGPT_Image_Jun_23__2026__10_40_41_AM-removebg-preview.png"
+            alt="EXOTIC GB HUB Logo"
+            style="width: 100%; height: 100%; object-fit: contain; border-radius: 8px;"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div style="display: none; width:100%; height:100%; background: linear-gradient(135deg, #ff007f, #0070f3); border-radius: 12px; align-items: center; justify-content: center; color: white; font-size: 1.3rem;">
+            <i class="fa-solid fa-fish-fins"></i>
+          </div>
+        </div>
+        <div class="brand-anim-wrapper">
+          <div class="animated-text-container">
+            <div class="nav-logo-text">EXOTIC GB HUB</div>
+          </div>
+          <i class="fa-solid fa-fish-fins swimming-fish-icon"></i>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#platforms">Platforms</a></li>
+        <li><a href="#specs">Specs</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#install">Install Guide</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+
+      <button class="nav-cta" type="button" onclick="triggerAppDownload()">
+        <i class="fa-solid fa-download"></i> Download App
+      </button>
+    </nav>
+  </header>
+
+  <main class="main-wrapper" id="top">
+
+    <!-- HERO / APP INTRODUCTION -->
+    <section class="hero-card reveal-on-scroll">
+      <div>
+        <div class="os-detected-pill" id="osDetectedPill">
+          <i class="fa-solid fa-microchip"></i>
+          <span id="osDetectedText">Detecting your device...</span>
+        </div>
+
+        <h1 class="hero-title">
+          Your Premium Aquatic World, <span class="color-text-gradient">On Any Device.</span>
+        </h1>
+
+        <p class="hero-desc">
+          Explore 150+ exotic ornamental fish breeds, rimless tanks, aquascaping hardware, and built-in tank volume calculators. Available as a native <strong>Android App</strong> and an instant <strong>Web Platform</strong> for Windows &amp; Android.
+        </p>
+
+        <!-- Manual Platform Switcher -->
+        <div class="platform-switcher" role="tablist" aria-label="Select Platform">
+          <button class="platform-tab active" type="button" id="tabAndroid" onclick="selectPlatform('android')">
+            <i class="fa-brands fa-android"></i> Android (App + Web)
+          </button>
+          <button class="platform-tab" type="button" id="tabWindows" onclick="selectPlatform('windows')">
+            <i class="fa-brands fa-windows"></i> Windows (Web Only)
+          </button>
+        </div>
+
+        <!-- Dynamic Platform Info Box -->
+        <div class="platform-status-box status-android" id="platformStatusBox">
+          <div class="platform-status-icon" id="platformStatusIcon">
+            <i class="fa-brands fa-android"></i>
+          </div>
+          <div class="platform-status-text">
+            <h4 id="platformStatusTitle">Android: Native App &amp; Website Available</h4>
+            <p id="platformStatusDesc">
+              Install the lightweight EXOTIC GB HUB Android APK for faster browsing, offline caching, and instant stock updates—or open our mobile web app directly.
+            </p>
+          </div>
+        </div>
+
+        <!-- Dynamic Action Buttons -->
+        <div class="hero-actions" id="heroActions">
+          <button class="btn-primary-download" type="button" id="primaryHeroBtn" onclick="triggerAppDownload()">
+            <i class="fa-solid fa-download"></i>
+            <span>Download Android App (APK)</span>
+          </button>
+          <a
+            href="https://nandantechhub.github.io/EXOTIC-GB-HUB-PRO/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-secondary-web"
+            id="secondaryHeroBtn"
+          >
+            <i class="fa-solid fa-globe"></i>
+            <span>Launch Web App</span>
+          </a>
+        </div>
+
+        <div class="quick-meta-row">
+          <span><i class="fa-solid fa-circle-check"></i> Version 2.4.0</span>
+          <span><i class="fa-solid fa-shield-halved"></i> 100% Safe &amp; Verified</span>
+          <span><i class="fa-solid fa-bolt"></i> 463 KB Lightweight</span>
+        </div>
+      </div>
+
+      <!-- Interactive Phone Preview -->
+      <div class="device-showcase">
+        <div class="phone-frame">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="mock-header">
+              <span class="mock-brand">EXOTIC GB HUB</span>
+              <i class="fa-solid fa-fish-fins" style="color:#ec4899;"></i>
+            </div>
+
+            <div class="mock-banner">
+              <span class="mock-banner-badge">PREMIUM AQUATIC WORLD</span>
+              <h5>Bred for Royalty.<br>Vetted for Life.</h5>
+              <p>150+ exotic breeds &amp; rimless tanks.</p>
+            </div>
+
+            <div class="mock-cats">
+              <div class="mock-cat-item">
+                <i class="fa-solid fa-fish-fins" style="color:#ff3366;"></i>
+                <span>Live Fishes</span>
+              </div>
+              <div class="mock-cat-item">
+                <i class="fa-solid fa-water" style="color:#06b6d4;"></i>
+                <span>Rimless Tanks</span>
+              </div>
+              <div class="mock-cat-item">
+                <i class="fa-solid fa-calculator" style="color:#8b5cf6;"></i>
+                <span>Tank Calc</span>
+              </div>
+              <div class="mock-cat-item">
+                <i class="fa-solid fa-gem" style="color:#10b981;"></i>
+                <span>Aquascape</span>
+              </div>
+            </div>
+
+            <div class="mock-bottom-bar">
+              <span><i class="fa-solid fa-shield-halved" style="color:#10b981; margin-right:6px;"></i>100% Live Arrival</span>
+              <span class="badge">v2.4</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLATFORM AVAILABILITY SECTION -->
+    <section class="section-block reveal-on-scroll" id="platforms">
+      <span class="section-eyebrow">Cross-Device Access</span>
+      <h2 class="section-title">Choose Your <span class="color-text-gradient">Platform</span></h2>
+
+      <div class="platform-grid">
+        <!-- Android Card -->
+        <div class="platform-card android-card">
+          <div class="platform-card-header">
+            <div class="platform-icon-lg"><i class="fa-brands fa-android"></i></div>
+            <span class="avail-badge both">App + Web Available</span>
+          </div>
+          <h3>Android Devices</h3>
+          <p>Enjoy the full EXOTIC GB HUB experience via our dedicated Android app or mobile browser.</p>
+          <ul class="platform-checklist">
+            <li><i class="fa-solid fa-check"></i> Direct one-tap APK download &amp; install</li>
+            <li><i class="fa-solid fa-check"></i> Offline-cached livestock catalog &amp; cart</li>
+            <li><i class="fa-solid fa-check"></i> Smooth mobile-first aquascaping tools</li>
+          </ul>
+          <div class="platform-card-actions">
+            <button class="btn-primary-download" type="button" style="padding: 12px 24px; font-size: 0.9rem;" onclick="triggerAppDownload()">
+              <i class="fa-solid fa-download"></i> Download APK
+            </button>
+            <a
+              href="https://nandantechhub.github.io/EXOTIC-GB-HUB-PRO/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-secondary-web"
+              style="padding: 11px 22px; font-size: 0.9rem;"
+            >
+              <i class="fa-solid fa-globe"></i> Launch Web App
+            </a>
+          </div>
+        </div>
+
+        <!-- Windows Card -->
+        <div class="platform-card windows-card">
+          <div class="platform-card-header">
+            <div class="platform-icon-lg"><i class="fa-brands fa-windows"></i></div>
+            <span class="avail-badge web-only">Website Available</span>
+          </div>
+          <h3>Windows PC &amp; Laptops</h3>
+          <p>Access the complete widescreen dashboard directly in Chrome, Edge, or Firefox—no desktop installer required.</p>
+          <ul class="platform-checklist">
+            <li><i class="fa-solid fa-check"></i> Instant browser access with zero downloads</li>
+            <li><i class="fa-solid fa-check"></i> Full-screen live aquarium &amp; stock gallery</li>
+            <li><i class="fa-solid fa-check"></i> Optional Android APK download to transfer to phone</li>
+          </ul>
+          <div class="platform-card-actions">
+            <a
+              href="https://nandantechhub.github.io/EXOTIC-GB-HUB-PRO/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-primary-download"
+              style="padding: 12px 24px; font-size: 0.9rem;"
+            >
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Launch Web App
+            </a>
+            <button class="btn-secondary-web" type="button" style="padding: 11px 22px; font-size: 0.9rem;" onclick="triggerAppDownload()">
+              <i class="fa-brands fa-android"></i> Get Android APK
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- APP SPECIFICATIONS -->
+    <section class="section-block reveal-on-scroll" id="specs">
+      <div class="specs-wrapper">
+        <span class="section-eyebrow">Technical Details</span>
+        <h2 class="section-title">App <span class="color-text-gradient">Specifications</span></h2>
+
+        <div class="specs-grid">
+          <div class="spec-item">
+            <div class="spec-label"><i class="fa-solid fa-tag"></i> App Name</div>
+            <div class="spec-value">EXOTIC GB HUB</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-label"><i class="fa-solid fa-code-branch"></i> Version</div>
+            <div class="spec-value">v2.4.0 (Latest)</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-label"><i class="fa-solid fa-hard-drive"></i> File Size</div>
+            <div class="spec-value">463 KB</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-label"><i class="fa-brands fa-android"></i> Min Android OS</div>
+            <div class="spec-value">Android 8.0+</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-label"><i class="fa-solid fa-desktop"></i> Windows Support</div>
+            <div class="spec-value">Web Platform</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-label"><i class="fa-solid fa-box"></i> Package Type</div>
+            <div class="spec-value">Signed APK / PWA</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-label"><i class="fa-solid fa-calendar-check"></i> Last Updated</div>
+            <div class="spec-value">Dec 2026</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-label"><i class="fa-solid fa-shield-halved"></i> License &amp; Cost</div>
+            <div class="spec-value">Free to Use</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KEY FEATURES -->
+    <section class="section-block reveal-on-scroll" id="features">
+      <span class="section-eyebrow">Inside EXOTIC GB HUB</span>
+      <h2 class="section-title">Everything Aquarists <span class="color-text-gradient">Need</span></h2>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon fi-pink"><i class="fa-solid fa-fish-fins"></i></div>
+          <h3>150+ Exotic Fish Breeds</h3>
+          <p>Browse quarantined show strains, rare ornamental livestock, and live arrivals with instant search and pricing.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon fi-purple"><i class="fa-solid fa-calculator"></i></div>
+          <h3>Tank Volume Calculator</h3>
+          <p>Built-in calculator for gross/net liters, US gallons, and recommended minimum filter turnover (5x L/h).</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon fi-emerald"><i class="fa-solid fa-box-open"></i></div>
+          <h3>100% Live Arrival</h3>
+          <p>Every fish undergoes a strict conditioning and quarantine protocol for safe doorstep delivery.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon fi-cyan"><i class="fa-solid fa-water"></i></div>
+          <h3>Rimless Tanks &amp; Decor</h3>
+          <p>Shop ultra-clear rimless tanks, driftwood, rocks, CO2 systems, filters, and specialized fish nutrition.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon fi-amber"><i class="fa-solid fa-bolt"></i></div>
+          <h3>Instant Offline Cache</h3>
+          <p>Smart IndexedDB caching keeps the app fast and responsive even on slow mobile data connections.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon fi-blue"><i class="fa-solid fa-headset"></i></div>
+          <h3>Direct Hobbyist Support</h3>
+          <p>Connect directly via WhatsApp, Instagram, or built-in assistant for cycling and water parameter guidance.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTALL GUIDE & RELEASE NOTES -->
+    <section class="section-block reveal-on-scroll" id="install">
+      <div class="split-grid">
+        <div class="glass-panel">
+          <span class="section-eyebrow">Android Setup</span>
+          <h2 class="section-title" style="font-size: 1.65rem;">How to Install <span class="color-text-gradient">the APK</span></h2>
+
+          <div class="step-list">
+            <div class="step-item">
+              <div class="step-num">1</div>
+              <div>
+                <h4>Tap "Download Android App"</h4>
+                <p>Click the download button above to save <strong>ExoticGB.apk</strong> directly to your phone.</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <div class="step-num">2</div>
+              <div>
+                <h4>Allow Unknown Sources (If Prompted)</h4>
+                <p>Open the downloaded file. If Android asks, enable <em>"Allow from this source"</em> in your browser settings.</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <div class="step-num">3</div>
+              <div>
+                <h4>Install &amp; Start Exploring</h4>
+                <p>Tap <strong>Install</strong>, open EXOTIC GB HUB from your home screen, and browse live exotic stocks.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-panel">
+          <span class="section-eyebrow">What's New</span>
+          <h2 class="section-title" style="font-size: 1.65rem;">Release <span class="color-text-gradient">Changelog</span></h2>
+
+          <div class="changelog-item">
+            <div class="changelog-header">
+              <span class="version-tag">v2.4.0</span>
+              <span class="changelog-date">Dec 2026</span>
+            </div>
+            <ul class="changelog-notes">
+              <li>Added instant IndexedDB offline store caching.</li>
+              <li>Improved Tank Volume &amp; Stocking Calculator accuracy.</li>
+              <li>Faster mobile carousel and smoother aquarium canvas.</li>
+            </ul>
+          </div>
+
+          <div class="changelog-item">
+            <div class="changelog-header">
+              <span class="version-tag">v2.1.0</span>
+              <span class="changelog-date">Oct 2026</span>
+            </div>
+            <ul class="changelog-notes">
+              <li>Launched quick-add cart pill with live rupee totals.</li>
+              <li>Added Aquascaping Community Showcase gallery.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="section-block reveal-on-scroll" id="faq">
+      <span class="section-eyebrow">Common Questions</span>
+      <h2 class="section-title">Frequently Asked <span class="color-text-gradient">Questions</span></h2>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-question" type="button" onclick="toggleFaq(this)">
+            <span>Is there a Windows desktop app to download?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>On Windows, EXOTIC GB HUB runs directly as a full-featured Web Platform—no installation needed. Just click "Launch Web App" to access the complete dashboard in your browser.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button" onclick="toggleFaq(this)">
+            <span>Can Android users use both the app and the website?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Yes! Android users can either download and install the native APK app for the smoothest experience, or open our responsive website directly in Chrome.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button" onclick="toggleFaq(this)">
+            <span>Is the EXOTIC GB HUB APK safe to install?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. The APK is our official build with zero third-party adware and requires no unnecessary device permissions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER (Matches Dashboard Socials) -->
+    <footer class="footer-card reveal-on-scroll">
+      <h3 style="font-family:'Space Grotesk', sans-serif; font-size:1.5rem; font-weight:800; margin-bottom:6px;">
+        Connect With <span class="color-text-gradient">EXOTIC GB HUB</span>
+      </h3>
+      <p style="color:var(--text-muted); font-size:0.92rem;">
+        Android App &amp; Web Store Available • Windows Web Platform Ready
+      </p>
+
+      <div class="social-icons-row">
+        <a href="https://www.instagram.com/exotic_gb_hub" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/918884730939" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="https://youtube.com/@nandanking-j3i" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="tel:+918884730939" class="social-btn" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+      </div>
+
+      <p style="color:var(--text-muted); font-size:0.86rem; font-weight:600;">
+        © 2026 EXOTIC GB HUB. All Rights Reserved.
+      </p>
+    </footer>
+  </main>
+
+  <!-- DOWNLOAD TOAST NOTIFICATION -->
+  <div class="toast-box" id="downloadToast" role="status" aria-live="polite">
+    <div class="toast-icon"><i class="fa-solid fa-check"></i></div>
+    <div>
+      <div style="font-weight:800; font-size:0.92rem;" id="toastTitle">Download Started</div>
+      <div style="font-size:0.8rem; color:#cbd5e1;" id="toastMsg">ExoticGB.apk is downloading...</div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
